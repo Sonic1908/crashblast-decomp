@@ -39,7 +39,10 @@
 020026a8 Input::Unk4                  (match)
 020026c0 Input::Held                  (match)
 02002d38 AgbMain
-02003300 C02003300::M02003300         (match)
+020032d8 C02003358::Update               (match)
+02003300 C02003358::ProcessInput         (match)
+02003324 C02003358::~C02003358           (match)
+02003358 C02003358::C02003358            (match)
 020036f4 EnableDisplay               (match)
 02003860 Base::Draw             (match)
 0200388c Base::Update           (match)
@@ -101,6 +104,7 @@
 02018d08 vtable_C02000a74           (match)
 02018d30 vtable_Screen
 02018db8 vtable_C02001f44           (match)
+02018e08 vtable_C02003358           (match)
 02018e30 vtable_Base            (match)
 02018e58 vtable_Object
 02019248 vtable_Menu            (match)
