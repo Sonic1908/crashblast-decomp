@@ -52,6 +52,7 @@ UNITS = {
     "font": (0x02001B78, [("C02001b78::Width, Classify", 0x02001B78, 180)], []),
     "fontacc": (0x02001C98, [("C02001c98 accessors", 0x02001C98, 44)], []),
     "bgoffset": (0x020003FC, [("SetBgOffset", 0x020003FC, 76)], []),
+    "display": (0x020036F4, [("EnableDisplay", 0x020036F4, 36)], []),
     "release": (0x020015C8, [("C020015c8::~C020015c8", 0x020015C8, 36)], []),
     "input": (0x02002690, [("Input::Pressed, Unk4, Held", 0x02002690, 72)], []),
     "particle": (0x02003300, [("C02003300::M02003300", 0x02003300, 36)], []),

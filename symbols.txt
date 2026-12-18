@@ -40,6 +40,7 @@
 020026c0 Input::Held                  (match)
 02002d38 AgbMain
 02003300 C02003300::M02003300         (match)
+020036f4 EnableDisplay               (match)
 02003860 Base::Draw             (match)
 0200388c Base::Update           (match)
 020038b8 Base::ProcessInput     (match)
@@ -55,6 +56,7 @@
 02003a50 Object::Object         (match)
 02003a60 Object::IsDead         (match)
 02003a64 Object::Kill           (match)
+02003bcc StartDma                    (pending)
 020061d4 C020061d4::M020061d4         (match)
 020062f4 C020062f4::M020062f4         (match)
 02006558 C02006558::C02006558 (match)
