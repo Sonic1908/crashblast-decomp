@@ -2,7 +2,7 @@
 
 Status: the binary is rebuilt identically from its parts. `Base`, `Object`, `Screen`,
 the game class (`C02000a74`: round logic and hit detection) and most of the menus match
-when compiled, vtables included: 8064 of 35,824 code bytes (22.51 %, not counting IWRAM).
+when compiled, vtables included: 8108 of 35,824 code bytes (22.63 %, not counting IWRAM).
 The rebuild does not use that C++ yet. `make match` checks everything and shows progress.
 
 ## Usage
