@@ -12,6 +12,8 @@
 02001414 Screen::~Screen        (match)
 020015a0 C020015a0::Advance         (match)
 020015c8 C020015c8::~C020015c8        (match)
+02001b78 C02001b78::Width            (match)
+02001be8 C02001b78::Classify         (match)
 02001f44 C02001f44::C02001f44        (pending)
 0200207c C02001f44::Update            (match)
 020020f8 C02001f44::M020020f8         (match)
