@@ -51,6 +51,7 @@ UNITS = {
     "shot": (0x0200207C, [("C02001f44 methods", 0x0200207C, 492)], [("9C02001f44", 0x02018DB8)]),
     "font": (0x02001B78, [("C02001b78::Width, Classify", 0x02001B78, 180)], []),
     "fontacc": (0x02001C98, [("C02001c98 accessors", 0x02001C98, 44)], []),
+    "bgoffset": (0x020003FC, [("SetBgOffset", 0x020003FC, 76)], []),
     "release": (0x020015C8, [("C020015c8::~C020015c8", 0x020015C8, 36)], []),
     "input": (0x02002690, [("Input::Pressed, Unk4, Held", 0x02002690, 72)], []),
     "particle": (0x02003300, [("C02003300::M02003300", 0x02003300, 36)], []),
@@ -103,6 +104,23 @@ def run(*args):
     subprocess.run([str(a) for a in args], check=True)
 
 
+def update_readme(matched):
+    """Rewrites the progress block of README.md (between the progress markers)."""
+    readme = Path(__file__).resolve().parent.parent / "README.md"
+    text = readme.read_text()
+    start, end = "<!-- progress -->", "<!-- /progress -->"
+    if start not in text or end not in text:
+        return
+    pct = 100 * matched / CODE_SIZE
+    filled = round(pct / 100 * 40)
+    bar = "#" * filled + "-" * (40 - filled)
+    block = (f"{start}\n```\n[{bar}] {pct:.2f} %\n```\n"
+             f"{matched} of {CODE_SIZE:,} code bytes matched (IWRAM not counted).\n{end}")
+    head, rest = text.split(start, 1)
+    tail = rest.split(end, 1)[1]
+    readme.write_text(head + block + tail)
+
+
 def main():
     agbcp = os.environ.get("AGBCP") or sys.exit("set AGBCP to the path of agbcp")
     program = (ROOT / "build/program.bin").read_bytes()
@@ -148,6 +166,7 @@ def main():
                 print(f"{name}: vtable of {cls} MISMATCH")
     print(f"progress: {matched} of {CODE_SIZE} code bytes "
           f"({100 * matched / CODE_SIZE:.2f} %), not counting IWRAM")
+    update_readme(matched)
     sys.exit(1 if failed else 0)
 
 

@@ -1,4 +1,5 @@
 020000e0 crt0
+020003fc SetBgOffset                (match)
 02000550 operator_delete
 0200055c operator_new
 02000a74 C02000a74::C02000a74         (match)

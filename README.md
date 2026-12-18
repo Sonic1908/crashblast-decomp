@@ -1,9 +1,16 @@
 # Crash Bandicoot Blast! (GBA) - decomp
 
-Status: the binary is rebuilt identically from its parts. `Base`, `Object`, `Screen`,
-the game class (`C02000a74`: round logic and hit detection) and most of the menus match
-when compiled, vtables included: 8108 of 35,824 code bytes (22.63 %, not counting IWRAM).
-The rebuild does not use that C++ yet. `make match` checks everything and shows progress.
+## Progress
+
+<!-- progress -->
+```
+[#########-------------------------------] 22.85 %
+```
+8184 of 35,824 code bytes matched (IWRAM not counted).
+<!-- /progress -->
+
+The binary is rebuilt identically from its parts. The matching C++ is checked by
+`make match`, which also refreshes the bar above. The rebuild does not use that C++ yet.
 
 ## Usage
 
