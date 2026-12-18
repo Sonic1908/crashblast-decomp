@@ -22,14 +22,16 @@ FLAGS = ["-quiet", "-mthumb-interwork", "-fno-rtti", "-fno-exceptions",
 # (FUN_, DAT_, Mxxxxxxxx, Cxxxxxxxx) resolve automatically.
 KNOWN = {
     "__builtin_new": 0x0200055C, "__builtin_delete": 0x02000550,
-    "_call_via_r1": 0x020088E8, "_call_via_r2": 0x020088EC, "_call_via_r5": 0x020088F8, "_._9C02008250": 0x020081E8, "_._6Object": 0x02003A30, "__6Object": 0x02003A50, "__divsi3": 0x02000164,
+    "_call_via_r1": 0x020088E8, "_call_via_r2": 0x020088EC, "_call_via_r4": 0x020088F4, "_call_via_r5": 0x020088F8, "_._9C02008250": 0x020081E8, "_._6Object": 0x02003A30, "__6Object": 0x02003A50, "__divsi3": 0x02000164,
     "__4Base": 0x020039FC, "_._4Base": 0x0200399C,
     "AddChild__4BaseP6Object": 0x02003978, "RemoveChild__4BaseP6Object": 0x02003920,
     "ProcessInput__4Base": 0x020038B8, "Update__4Base": 0x0200388C,
     "Draw__4Base": 0x02003860, "ProcessInput__6Object": 0x02003A2C,
     "Update__6Object": 0x02003A28, "Draw__6Object": 0x02003A24,
 }
-KNOWN_DATA = {"_vt.6Object": 0x02018E58, "_vt.4Menu": 0x02019248}
+KNOWN_DATA = {"_vt.6Object": 0x02018E58, "_vt.4Menu": 0x02019248,
+              "_vt.9C02004ce4": 0x02018EA8, "_vt.9C02004d90": 0x02018ED0,
+              "_vt.9C02004e5c": 0x02018EF8, "_vt.9C02004ef8": 0x02018F20}
 KNOWN.update({
     "ProcessInput__4Menu": 0x02006818, "Update__4Menu": 0x020067C0, "Draw__4Menu": 0x0200678C,
     "MoveCursor__4Menui": 0x0200671C, "AddItem__4MenuP4Item": 0x02006774,
@@ -53,6 +55,7 @@ UNITS = {
     "fontacc": (0x02001C98, [("C02001c98 accessors", 0x02001C98, 44)], []),
     "bgoffset": (0x020003FC, [("SetBgOffset", 0x020003FC, 76)], []),
     "display": (0x020036F4, [("EnableDisplay", 0x020036F4, 36)], []),
+    "label": (0x02004CC8, [("HUD labels", 0x02004CC8, 560)], []),
     "popup": (0x020032D8, [("C02003358", 0x020032D8, 236)], [("9C02003358", 0x02018E08)]),
     "release": (0x020015C8, [("C020015c8::~C020015c8", 0x020015C8, 36)], []),
     "input": (0x02002690, [("Input::Pressed, Unk4, Held", 0x02002690, 72)], []),

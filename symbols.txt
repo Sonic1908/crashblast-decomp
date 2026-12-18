@@ -109,3 +109,7 @@
 02018e58 vtable_Object
 02019248 vtable_Menu            (match)
 02019558 gInput                 (tentative)
+02018ea8 vtable_C02004ce4        (tentative)
+02018ed0 vtable_C02004d90        (tentative)
+02018ef8 vtable_C02004e5c        (tentative)
+02018f20 vtable_C02004ef8        (tentative)
