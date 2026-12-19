@@ -22,7 +22,7 @@ FLAGS = ["-quiet", "-mthumb-interwork", "-fno-rtti", "-fno-exceptions",
 # (FUN_, DAT_, Mxxxxxxxx, Cxxxxxxxx) resolve automatically.
 KNOWN = {
     "__builtin_new": 0x0200055C, "__builtin_delete": 0x02000550,
-    "_call_via_r1": 0x020088E8, "_call_via_r2": 0x020088EC, "_call_via_r4": 0x020088F4, "_call_via_r5": 0x020088F8, "_._9C02008250": 0x020081E8, "_._6Object": 0x02003A30, "__6Object": 0x02003A50, "__divsi3": 0x02000164,
+    "_call_via_r1": 0x020088E8, "_call_via_r2": 0x020088EC, "_call_via_r4": 0x020088F4, "_call_via_r5": 0x020088F8, "_._9C02008250": 0x020081E8, "_._6Object": 0x02003A30, "__6Object": 0x02003A50, "__divsi3": 0x02000164, "Update__9C02004ef8": 0x02004EC4, "__9C02008250": 0x02008250, "__7AnimObjPv": 0x020015EC,
     "__4Base": 0x020039FC, "_._4Base": 0x0200399C,
     "AddChild__4BaseP6Object": 0x02003978, "RemoveChild__4BaseP6Object": 0x02003920,
     "ProcessInput__4Base": 0x020038B8, "Update__4Base": 0x0200388C,
@@ -31,7 +31,10 @@ KNOWN = {
 }
 KNOWN_DATA = {"_vt.6Object": 0x02018E58, "_vt.4Menu": 0x02019248,
               "_vt.9C02004ce4": 0x02018EA8, "_vt.9C02004d90": 0x02018ED0,
-              "_vt.9C02004e5c": 0x02018EF8, "_vt.9C02004ef8": 0x02018F20}
+              "_vt.9C02004e5c": 0x02018EF8, "_vt.9C02004ef8": 0x02018F20,
+              "_vt.9C020040e0": 0x02018F98, "_vt.9C020041d8": 0x02018F70,
+              "_vt.9C02004a68": 0x02019010, "_vt.9C02004ae0": 0x02019038,
+              "_vt.9C02004c44": 0x02018E80}
 KNOWN.update({
     "ProcessInput__4Menu": 0x02006818, "Update__4Menu": 0x020067C0, "Draw__4Menu": 0x0200678C,
     "MoveCursor__4Menui": 0x0200671C, "AddItem__4MenuP4Item": 0x02006774,
@@ -55,6 +58,13 @@ UNITS = {
     "fontacc": (0x02001C98, [("C02001c98 accessors", 0x02001C98, 44)], []),
     "bgoffset": (0x020003FC, [("SetBgOffset", 0x020003FC, 76)], []),
     "display": (0x020036F4, [("EnableDisplay", 0x020036F4, 36)], []),
+    "hud_score1": (0x020040E0, [("C020040e0", 0x020040E0, 248)], []),
+    "hud_score2": (0x020041D8, [("C020041d8", 0x020041D8, 420)], []),
+    "hud_info": (0x02004A68, [("C02004a68, C02004ae0", 0x02004A68, 296)], []),
+    "hud_name": (0x02004C24, [("C02004c44", 0x02004C24, 164)], []),
+    "label_base": (0x02004EF8, [("C02004ef8 base", 0x02004EF8, 152)], [("9C02004ef8", 0x02018F20)]),
+    "sprite": (0x02004F90, [("C02004f90", 0x02004F90, 360)], [("9C02004f90", 0x02019060)]),
+    "slots": (0x020050F8, [("Slots and Rect", 0x020050F8, 256)], []),
     "label": (0x02004CC8, [("HUD labels", 0x02004CC8, 560)], []),
     "popup": (0x020032D8, [("C02003358", 0x020032D8, 236)], [("9C02003358", 0x02018E08)]),
     "release": (0x020015C8, [("C020015c8::~C020015c8", 0x020015C8, 36)], []),
