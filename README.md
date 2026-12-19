@@ -4,9 +4,9 @@
 
 <!-- progress -->
 ```
-[############----------------------------] 30.36 %
+[#############---------------------------] 33.14 %
 ```
-10876 of 35,824 code bytes matched (IWRAM not counted).
+11872 of 35,824 code bytes matched (IWRAM not counted).
 <!-- /progress -->
 
 The binary is rebuilt identically from its parts. The matching C++ is checked by

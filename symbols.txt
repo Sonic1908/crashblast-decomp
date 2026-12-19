@@ -119,3 +119,6 @@
 02019010 vtable_C02004a68        (tentative)
 02019038 vtable_C02004ae0        (tentative)
 02019060 vtable_C02004f90        (match)
+02018ce0 vtable_C0200056c        (match)
+02018fc0 vtable_C02003eac        (match)
+02018fe8 vtable_C02003d38        (tentative)
