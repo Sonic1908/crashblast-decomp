@@ -77,6 +77,7 @@ UNITS = {
     "rect2": (0x020051F8, [("Rect and keypad wake helpers", 0x020051F8, 280)], []),
     "table_ctor": (0x02005418, [("C02005418", 0x02005418, 16)], []),
     "oam": (0x02003614, [("OAM helpers", 0x02003614, 224)], []),
+    "oam_link": (0x02003500, [("SetPriority", 0x02003500, 100), ("SetObjMode", 0x02003564, 32), ("SetGfxMode", 0x02003584, 32)], []),
     "oam_attr": (0x020035A4, [("SetFlip", 0x020035A4, 48), ("SetPalette", 0x020035D8, 32), ("GetTileAddr", 0x020035F8, 24)], []),
     "freeslot": (0x020033C4, [("FreeSlot", 0x020033C4, 120)], []),
     "trig": (0x0200539C, [("Sine/cosine lookup", 0x0200539C, 124)], []),
